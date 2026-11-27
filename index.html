@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scam Shield — One check. Fewer regrets.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,600;1,6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hero-wrapper">
+    <!-- Staggered Brick-Rectangle Background Grid -->
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#" class="logo" aria-label="Scam Shield Home">
+          <span class="logo-top">
+            SCAM
+            <svg class="logo-strike" viewBox="0 0 84 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M2 19L82 3" stroke="#E86A17" stroke-width="4" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="logo-bottom">Shield</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="#report">Report a scam</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#scam-types">Scam types</a>
+          <a href="#businesses">For businesses</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#signin" class="sign-in-link">Sign in</a>
+          <a href="#check" class="btn-outline">Check now</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Hero Content -->
+    <main class="hero-main">
+      <div class="container hero-content">
+        <!-- Live Status Pill -->
+        <div class="live-badge">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span><strong>LIVE</strong> &middot; 4,000+ checks run this month</span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="hero-title">
+          One check. <span class="accent-italic">Fewer regrets.</span>
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="hero-subtitle">
+          Scamshield tells you if a phone number, social handle, website, or email has been flagged.<br class="desktop-break" />
+          Before you send a kobo
+        </p>
+
+        <!-- Search Form -->
+        <form class="search-bar" action="#check" method="GET">
+          <label for="lookup-input" class="sr-only">URL, email, @seller handle, phone number</label>
+          <div class="search-input-wrap">
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              id="lookup-input"
+              type="text"
+              placeholder="URL, email, @seller handle, phone number"
+              autocomplete="off"
+            />
+          </div>
+          <button type="submit" class="btn-primary">Check it</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Bottom Trust & Stats Strip -->
+    <section class="trust-bar" aria-label="Platform Statistics">
+      <div class="container trust-inner">
+        <div class="trust-headline">
+          Trusted by <span class="serif-italic">buyers, traders and freelancers</span>
+        </div>
+
+        <div class="trust-stats">
+          <div class="stat-item">
+            <span class="stat-number">47,000+</span>
+            <span class="stat-label">Checks completed</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">12,000+</span>
+            <span class="stat-label">Flagged reports</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
